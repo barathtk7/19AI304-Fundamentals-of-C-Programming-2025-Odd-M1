@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+# Date : 10/10/2026
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -26,7 +26,20 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main(void) { int i = 42; /* integer literal / float f = 3.14f; / float literal (f suffix makes it float, not double) / char c = 'A'; / character literal (single quotes) / char s[] = "Hello, C"; / string literal (double quotes) */
+
+printf("Integer literal   : %d\n", i);
+printf("Float literal     : %.2f\n", f);
+printf("Character literal : %c\n", c);
+printf("String literal    : %s\n", s);
+
+return 0;
+
 # Output:
+<img width="712" height="182" alt="image" src="https://github.com/user-attachments/assets/5ce934a3-61b7-4eb9-ba72-2df6d1138597" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -35,7 +48,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -57,7 +70,20 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159 /* macro constant: replaced by the preprocessor, no semicolon */
+
+int main(void) { const int MAX_MARKS = 100; /* constant variable: real variable, read-only */
+
+printf("Macro constant (PI)           : %.5f\n", PI);
+printf("Constant variable (MAX_MARKS) : %d\n", MAX_MARKS);
+
+return 0;
+}
 # Output:
+<img width="717" height="167" alt="image" src="https://github.com/user-attachments/assets/7ad29db5-50ec-451b-ae35-8a2f1043d849" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -66,7 +92,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:3
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
@@ -81,14 +107,27 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main(void) { int a = 25; float b = 5.75f; double c = 12345.678901; char d = 'Z';
+
+printf("int    : %d\n",    a);
+printf("float  : %f\n",    b);
+printf("double : %lf\n",   c);
+printf("char   : %c\n",    d);
+
+return 0;
+}
 # Output:
+<img width="721" height="140" alt="image" src="https://github.com/user-attachments/assets/363e4257-d9f5-4c90-89d0-f1dae326cec2" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
   Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
 # Algorithm:
@@ -120,7 +159,42 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main(void) { int a, b;
+
+printf("Enter two integers: ");
+if (scanf("%d %d", &a, &b) != 2) {
+    printf("Invalid input.\n");
+    return 1;
+}
+
+printf("\n--- Arithmetic Operations ---\n");
+printf("Addition       : %d + %d = %d\n", a, b, a + b);
+printf("Subtraction    : %d - %d = %d\n", a, b, a - b);
+printf("Multiplication : %d * %d = %d\n", a, b, a * b);
+
+if (b != 0) {                      /* dividing by 0 is undefined behaviour */
+    printf("Division       : %d / %d = %d\n", a, b, a / b);
+    printf("Remainder      : %d %% %d = %d\n", a, b, a % b);
+} else {
+    printf("Division       : cannot divide by zero\n");
+    printf("Remainder      : cannot divide by zero\n");
+}
+
+printf("\n--- Bitwise Operations ---\n");
+printf("AND         : %d & %d  = %d\n", a, b, a & b);
+printf("OR          : %d | %d  = %d\n", a, b, a | b);
+printf("XOR         : %d ^ %d  = %d\n", a, b, a ^ b);
+printf("Left shift  : %d << 1  = %d\n", a, a << 1);
+printf("Right shift : %d >> 1  = %d\n", a, a >> 1);
+printf("NOT         : ~%d = %d, ~%d = %d\n", a, ~a, b, ~b);
+
+return 0;
+}
 # Output:
+<img width="717" height="473" alt="image" src="https://github.com/user-attachments/assets/91e17ba8-9c36-424b-83d3-4a00eded9ace" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -129,7 +203,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:5
   Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
+# Date : 10/10/2026
 # Aim:
   To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
 # Algorithm:
@@ -165,7 +239,27 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h> #include <ctype.h>
+
+int main(void) { char ch;
+
+printf("Enter a character: ");
+scanf(" %c", &ch);                       /* space before %c skips leftover newline/whitespace */
+
+int isVowel = (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+               ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U');
+
+const char *result =
+    isalpha((unsigned char)ch) ? (isVowel ? "Vowel" : "Consonant")
+                               : (isdigit((unsigned char)ch) ? "Digit" : "Special symbol");
+
+printf("'%c' is a %s\n", ch, result);
+
+return 0;
+}
 # Output:
+<img width="713" height="142" alt="image" src="https://github.com/user-attachments/assets/caa10add-16c7-4ae5-9dbc-4e610f5ffb14" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
